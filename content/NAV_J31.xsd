@@ -2,10 +2,10 @@
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J31/2.66.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J31/2.68.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J31/2.66.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J31/2.68.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -1357,6 +1357,36 @@
                <documentation>4=Felelős üzemvezető</documentation>
             </annotation>
          </enumeration>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_NAV_J31_NAV_J31_Keletkezett_termek_1">
+      <annotation>
+         <documentation>Enum értékek NAV_J31_Keletkezett_termek mátrix 1. oszlopból.</documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="27090010"/>
+         <enumeration value="27101971"/>
+         <enumeration value="27101975"/>
+         <enumeration value="27102090"/>
+         <enumeration value="38112100"/>
+         <enumeration value="38112900"/>
+         <enumeration value="38140090"/>
+         <enumeration value="38140090"/>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_NAV_J31_NAV_J31_Keletkezett_termek_2">
+      <annotation>
+         <documentation>Enum értékek NAV_J31_Keletkezett_termek mátrix 2. oszlopból.</documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont a) szerinti termék"/>
+         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
+         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
+         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
+         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
+         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
+         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont c) szerinti termék"/>
+         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont d) szerinti termék"/>
       </restriction>
    </simpleType>
    <simpleType name="Enum_NAV_J31_altalanos_irányítószám_2">
@@ -10659,36 +10689,6 @@
          <enumeration value="Kerékteleki"/>
       </restriction>
    </simpleType>
-   <simpleType name="Enum_NAV_J31_NAV_J31_Keletkezett_termek_1">
-      <annotation>
-         <documentation>Enum értékek NAV_J31_Keletkezett_termek mátrix 1. oszlopból.</documentation>
-      </annotation>
-      <restriction base="xs:string">
-         <enumeration value="27090010"/>
-         <enumeration value="27101971"/>
-         <enumeration value="27101975"/>
-         <enumeration value="27102090"/>
-         <enumeration value="38112100"/>
-         <enumeration value="38112900"/>
-         <enumeration value="38140090"/>
-         <enumeration value="38140090"/>
-      </restriction>
-   </simpleType>
-   <simpleType name="Enum_NAV_J31_NAV_J31_Keletkezett_termek_2">
-      <annotation>
-         <documentation>Enum értékek NAV_J31_Keletkezett_termek mátrix 2. oszlopból.</documentation>
-      </annotation>
-      <restriction base="xs:string">
-         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont a) szerinti termék"/>
-         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
-         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
-         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
-         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
-         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont b) szerinti termék"/>
-         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont c) szerinti termék"/>
-         <enumeration value="Jöt. 3.§ (2) bekezdés 27. pont d) szerinti termék"/>
-      </restriction>
-   </simpleType>
    <simpleType name="Enum_NAV_J31_etr_orszag_csrd_1">
       <annotation>
          <documentation>Enum értékek etr_orszag_csrd mátrix 1. oszlopból.</documentation>
@@ -11739,23 +11739,6 @@
          <documentation>Tevékenység során használni kívánt tárolótartály adatai</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_header" minOccurs="0">
-            <annotation>
-               <documentation>Lánc nem ismétlődő elemei (felületen előtte vagy utána jelennek meg)</documentation>
-            </annotation>
-            <complexType>
-               <sequence>
-                  <element name="FieldGroup_120102"
-                           type="tns:FieldGroup_NAV_J31_120102_Type"
-                           minOccurs="0"
-                           meta:metaType="FieldGroupMetaType">
-                     <annotation>
-                        <documentation>Egyedi lánc eleme elől</documentation>
-                     </annotation>
-                  </element>
-               </sequence>
-            </complexType>
-         </element>
          <element name="Chain_elem" minOccurs="0" maxOccurs="38961">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
@@ -11780,23 +11763,6 @@
          <documentation>Vezető tisztségviselő, jövedéki ügyintéző, felelős üzemvezető, valamint a szállítólevél, a borkísérő okmány aláírására jogosultak adatai</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_header" minOccurs="0">
-            <annotation>
-               <documentation>Lánc nem ismétlődő elemei (felületen előtte vagy utána jelennek meg)</documentation>
-            </annotation>
-            <complexType>
-               <sequence>
-                  <element name="FieldGroup_120143"
-                           type="tns:FieldGroup_NAV_J31_120143_Type"
-                           minOccurs="0"
-                           meta:metaType="FieldGroupMetaType">
-                     <annotation>
-                        <documentation>Egyedi lánc eleme elől</documentation>
-                     </annotation>
-                  </element>
-               </sequence>
-            </complexType>
-         </element>
          <element name="Chain_elem" minOccurs="0" maxOccurs="24975">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
@@ -11821,23 +11787,6 @@
          <documentation>Előállított és adófizetési kötelezettség alól mentesült termék, jövedék termék, valamint ETBE adatai</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_header" minOccurs="0">
-            <annotation>
-               <documentation>Lánc nem ismétlődő elemei (felületen előtte vagy utána jelennek meg)</documentation>
-            </annotation>
-            <complexType>
-               <sequence>
-                  <element name="FieldGroup_120170"
-                           type="tns:FieldGroup_NAV_J31_120170_Type"
-                           minOccurs="0"
-                           meta:metaType="FieldGroupMetaType">
-                     <annotation>
-                        <documentation>Egyedi lánc eleme elől</documentation>
-                     </annotation>
-                  </element>
-               </sequence>
-            </complexType>
-         </element>
          <element name="Chain_elem" minOccurs="0" maxOccurs="37962">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
@@ -13208,20 +13157,6 @@
          <documentation>Egyedi lánc eleme elől</documentation>
       </annotation>
       <all>
-         <element name="Field_0DXXXXB003A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (TER_LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="3"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0DXXXXB004A"
                   minOccurs="1"
                   meta:metaType="FieldMetaType">
@@ -13321,32 +13256,6 @@
          <documentation>Felhasználni, kiszerelni kérelmezett egyéb ellenőrzött ásványolaj, megfigyelt termék, denaturált alkohol</documentation>
       </annotation>
       <all>
-         <element name="Field_0FXXXXB003A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (TER.05_LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="3"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
-         <element name="Field_0FXXXXB004A"
-                  minOccurs="1"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (TER.05_LAPTIP)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <enumeration value="3"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0FXXXXC005A"
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
@@ -13366,14 +13275,14 @@
                   type="tns:Enum_NAV_J31_0FXXXXC001A"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(TER.HS)</documentation>
+               <documentation>KN-kódja (TER.HS)</documentation>
             </annotation>
          </element>
          <element name="Field_0FXXXXC002A"
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (___40826)</documentation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Megnevezése (___40826)</documentation>
             </annotation>
             <simpleType>
                <restriction base="string">
@@ -13388,22 +13297,8 @@
                   type="tns:Enum_NAV_J31_0FXXXXC003A"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(___41863)</documentation>
+               <documentation>Felhasználás célja (___41863)</documentation>
             </annotation>
-         </element>
-         <element name="Field_0FXXXXC004A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (TER.FELH_CEL_KOD)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="100"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
          </element>
          <element name="Field_0FXXXXC006A"
                   minOccurs="0"
@@ -13441,7 +13336,7 @@
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(keletkezettmegnev)</documentation>
+               <documentation>Megnevezése (keletkezettmegnev)</documentation>
             </annotation>
             <simpleType>
                <union memberTypes="tns:Enum_NAV_J31_NAV_J31_Keletkezett_termek_2">
@@ -13462,9 +13357,10 @@
                <documentation>Felhasználási arányszáma (-tól) (TER.FARSZAMTOL)</documentation>
             </annotation>
             <simpleType>
-               <restriction base="decimal">
-                  <totalDigits value="13"/>
-                  <fractionDigits value="8"/>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="13"/>
+                  <pattern value="[0-9,.]+"/>
                </restriction>
             </simpleType>
          </element>
@@ -13475,9 +13371,10 @@
                <documentation>Felhasználási arányszáma ( -ig) (TER.FARSZAMIG)</documentation>
             </annotation>
             <simpleType>
-               <restriction base="decimal">
-                  <totalDigits value="13"/>
-                  <fractionDigits value="8"/>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="13"/>
+                  <pattern value="[0-9,.]+"/>
                </restriction>
             </simpleType>
          </element>
@@ -13485,26 +13382,12 @@
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(TER.KTERMEK_MEE)</documentation>
+               <documentation>Mennyiségi egysége (TER.KTERMEK_MEE)</documentation>
             </annotation>
             <simpleType>
                <restriction base="string">
                   <minLength value="1"/>
                   <maxLength value="12"/>
-                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
-               </restriction>
-            </simpleType>
-         </element>
-         <element name="Field_0FXXXXC009A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ (ter.ktermek_nevkod)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="11"/>
                   <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
                </restriction>
             </simpleType>
@@ -13587,27 +13470,6 @@
             <annotation>
                <documentation>Hitelesítési bizonyítvány érvényességi ideje (-ig) (TAR.HITBIZERV_EVEGE01)</documentation>
             </annotation>
-         </element>
-      </all>
-   </complexType>
-   <complexType name="FieldGroup_NAV_J31_120102_Type">
-      <annotation>
-         <documentation>Egyedi lánc eleme elől</documentation>
-      </annotation>
-      <all>
-         <element name="Field_0HXXXXB003A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (TAR.LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
          </element>
       </all>
    </complexType>
@@ -13740,27 +13602,6 @@
          </element>
       </all>
    </complexType>
-   <complexType name="FieldGroup_NAV_J31_120143_Type">
-      <annotation>
-         <documentation>Egyedi lánc eleme elől</documentation>
-      </annotation>
-      <all>
-         <element name="Field_0IXXXXB003A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (SZADAT.LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
-      </all>
-   </complexType>
    <complexType name="FieldGroup_NAV_J31_120070_Type">
       <annotation>
          <documentation>Előállított és adófizetési kötelezettség alól mentesült termék, jövedék termék, valamint ETBE adatai</documentation>
@@ -13810,27 +13651,6 @@
          </element>
       </all>
    </complexType>
-   <complexType name="FieldGroup_NAV_J31_120170_Type">
-      <annotation>
-         <documentation>Egyedi lánc eleme elől</documentation>
-      </annotation>
-      <all>
-         <element name="Field_0JXXXXB003A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (ETBE.LAPSZAM)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
-      </all>
-   </complexType>
    <complexType name="FieldGroup_NAV_J31_120069_Type">
       <annotation>
          <documentation>Adóraktár területén kívül végzett termelői borkimérés helye</documentation>
@@ -13854,7 +13674,7 @@
                   minOccurs="0"
                   meta:metaType="FieldMetaType">
             <annotation>
-               <documentation>(UZLET.UZLET_CIM01)</documentation>
+               <documentation>Üzlethelyiség címe (UZLET.UZLET_CIM01)</documentation>
             </annotation>
             <simpleType>
                <restriction base="string">
